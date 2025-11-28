@@ -1,0 +1,134 @@
+.buy-number-wrapper {
+  width: 100%;
+  color: #e9e6ff;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.section-heading {
+  background: rgba(7, 5, 21, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 2rem;
+  border-radius: 28px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+}
+
+.section-label {
+  text-transform: uppercase;
+  letter-spacing: 0.4rem;
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.section-heading h2 {
+  margin: 0.5rem 0;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.section-subtext {
+  color: rgba(233, 231, 255, 0.76);
+  line-height: 1.7;
+}
+
+.daily-limit-info {
+  border-radius: 18px;
+  padding: 1rem 1.5rem;
+  background: linear-gradient(120deg, rgba(126, 0, 255, 0.32), rgba(0, 231, 255, 0.15));
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  font-weight: 600;
+  letter-spacing: 0.05rem;
+}
+
+.limit-warning {
+  border-radius: 22px;
+  padding: 1.5rem;
+  border: 1px solid rgba(255, 0, 122, 0.35);
+  background: rgba(60, 0, 21, 0.6);
+  color: #ffafc9;
+  box-shadow: 0 0 40px rgba(255, 0, 153, 0.2);
+}
+
+.limit-warning-content h3 {
+  margin: 0 0 0.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.3rem;
+  font-size: 0.8rem;
+}
+
+.limit-warning-content p {
+  margin: 0;
+  color: rgba(255, 214, 230, 0.85);
+}
+
+.selected-service-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+  padding: 1.5rem;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.banner-label {
+  text-transform: uppercase;
+  letter-spacing: 0.35rem;
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.4);
+  margin: 0;
+}
+
+.selected-service-banner h3 {
+  margin: 0.25rem 0 0;
+  font-size: 1.4rem;
+}
+
+.banner-reset {
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: transparent;
+  color: #fff;
+  letter-spacing: 0.2rem;
+  text-transform: uppercase;
+  padding: 0.6rem 1.8rem;
+  cursor: pointer;
+  transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.banner-reset:hover {
+  border-color: rgba(255, 255, 255, 0.5);
+  transform: translateY(-2px);
+}
+
+.buy-btn {
+  background: linear-gradient(120deg, #ff4dff, #6820ff);
+  border: none;
+  border-radius: 999px;
+  color: white;
+  font-weight: 700;
+  letter-spacing: 0.2rem;
+  text-transform: uppercase;
+  padding: 1rem 2.8rem;
+  align-self: center;
+  margin-top: 0.5rem;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.buy-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(255, 77, 255, 0.35);
+}
+
+@media (max-width: 640px) {
+  .section-heading {
+    padding: 1.5rem;
+  }
+
+  .daily-limit-info {
+    font-size: 0.9rem;
+  }
+}

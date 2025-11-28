@@ -1,0 +1,43 @@
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap");
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  background: #020207;
+  color: #f5f5ff;
+  font-family: "Sora", "Inter", sans-serif;
+  overflow-x: hidden;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 1024px) {
+  html,
+  body {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 640px) {
+  html,
+  body {
+    font-size: 1.05rem;
+  }
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a,
+button {
+  font-family: inherit;
+}

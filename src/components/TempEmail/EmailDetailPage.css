@@ -1,0 +1,125 @@
+.mail-detail-wrapper {
+  min-height: 100vh;
+  padding: 4rem 6vw;
+  background: radial-gradient(circle at top, #020207, #000000 65%);
+  color: #f5f5ff;
+}
+
+.mail-detail-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.mail-detail-back {
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: transparent;
+  color: #fff;
+  padding: 0.45rem 1.5rem;
+  letter-spacing: 0.18rem;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.mail-detail-pill {
+  border-radius: 999px;
+  padding: 0.35rem 1.2rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  text-transform: uppercase;
+  letter-spacing: 0.2rem;
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.detail-card {
+  background: rgba(4, 4, 12, 0.8);
+  border-radius: 34px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 2.5rem;
+  box-shadow: 0 35px 100px rgba(0, 0, 0, 0.65);
+}
+
+.detail-headline {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.detail-label {
+  text-transform: uppercase;
+  letter-spacing: 0.35rem;
+  font-size: 0.65rem;
+  color: rgba(255, 255, 255, 0.5);
+  margin: 0;
+}
+
+.detail-headline h1 {
+  margin: 0.4rem 0 0;
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+}
+
+.detail-time {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.8rem;
+}
+
+.detail-value {
+  margin: 0.3rem 0 0;
+  font-size: 1rem;
+  color: #fff;
+  word-break: break-word;
+}
+
+.detail-body {
+  background: rgba(0, 0, 0, 0.45);
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 1.5rem;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.7;
+  margin-bottom: 2rem;
+  overflow-x: auto;
+}
+
+.detail-attachments ul {
+  list-style: none;
+  padding: 0;
+  margin: 0.6rem 0 0;
+}
+
+.detail-attachments li + li {
+  margin-top: 0.4rem;
+}
+
+.detail-attachments a {
+  color: #8defff;
+  text-decoration: none;
+}
+
+.detail-attachments a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .mail-detail-wrapper {
+    padding: 3rem 1.5rem;
+  }
+
+  .detail-card {
+    padding: 1.8rem;
+  }
+}

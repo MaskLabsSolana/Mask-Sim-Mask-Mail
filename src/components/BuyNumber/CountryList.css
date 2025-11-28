@@ -1,0 +1,112 @@
+.country-card {
+  background: rgba(3, 3, 12, 0.85);
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 1.5rem;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.country-search-bar {
+  display: flex;
+  align-items: center;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 0.7rem 1.2rem;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.country-search-input {
+  background: transparent;
+  border: none;
+  outline: none;
+  flex: 1;
+  color: #f5f5ff;
+  font-size: 0.95rem;
+}
+
+.country-search-icon {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.country-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.2rem;
+  width: 100%;
+}
+
+.country-block {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.9rem 1rem;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 16px;
+  border: 1px solid transparent;
+  transition: border-color 0.3s ease, transform 0.3s ease;
+  gap: 0.6rem;
+  min-height: 86px;
+}
+
+.country-block:hover {
+  border-color: rgba(255, 255, 255, 0.12);
+  transform: translateY(-2px);
+}
+
+.country-left {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  color: #f7f6ff;
+  font-weight: 600;
+}
+
+.flag-img {
+  width: 36px;
+  height: 24px;
+  border-radius: 4px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.country-name {
+  margin: 0;
+}
+
+.country-code-badge {
+  margin: 0;
+  font-size: 0.75rem;
+  letter-spacing: 0.2rem;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.country-select-btn {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  padding: 0.45rem 1.3rem;
+  cursor: pointer;
+  font-size: 0.75rem;
+  letter-spacing: 0.1rem;
+  text-transform: uppercase;
+  transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+.country-select-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.country-select-btn.selected {
+  background: linear-gradient(120deg, #ff008c, #6800ff);
+  border-color: transparent;
+}
+
+@media (max-width: 560px) {
+  .country-card {
+    padding: 1.25rem;
+  }
+}

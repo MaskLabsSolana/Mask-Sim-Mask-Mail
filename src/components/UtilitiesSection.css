@@ -1,0 +1,124 @@
+.utilities-section {
+  padding: 72px 20px;
+  background: linear-gradient(180deg, rgba(10, 10, 15, 0.86) 0%, rgba(10, 10, 15, 0.9) 100%),
+              url('../assets/header.png') center / cover no-repeat fixed;
+}
+
+.utilities-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.utilities-title {
+  font-size: 2.4rem;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.utilities-subtitle {
+  text-align: center;
+  color: #cbd5e1;
+  margin-bottom: 34px;
+}
+
+.utilities-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.utility-card {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(16px) saturate(160%);
+  border-radius: 18px;
+  padding: 24px; /* larger */
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-height: 260px; /* bigger cards */
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  box-shadow: 0 20px 42px rgba(0, 0, 0, 0.35);
+}
+
+.utility-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 255, 255, 0.22);
+  box-shadow: 0 24px 56px rgba(0, 0, 0, 0.42);
+}
+
+.utility-badge {
+  font-size: 0.85rem;
+  color: #a5b4fc;
+  letter-spacing: 1px;
+}
+
+.utility-icon {
+  font-size: 0; /* hide inline spacing */
+  color: #e5e7eb;
+}
+
+.utility-icon svg {
+  width: 40px; /* bigger icon */
+  height: 40px;
+}
+
+.utility-heading {
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.utility-desc {
+  color: #d7dee8;
+  font-size: 0.98rem;
+  line-height: 1.7;
+  flex: 1;
+}
+
+.utility-actions {
+  display: flex;
+}
+
+.utility-btn {
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 0.98rem;
+}
+
+.utility-btn.primary {
+  background: linear-gradient(135deg, #3d73ff, #5b8cff);
+  color: white;
+  box-shadow: 0 10px 22px rgba(61, 115, 255, 0.32);
+  width: 100%;
+}
+
+.utility-btn.primary:hover {
+  filter: brightness(1.06);
+}
+
+@media (max-width: 1024px) {
+  .utilities-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .utilities-section {
+    padding: 56px 16px;
+    background-attachment: scroll;
+  }
+  .utilities-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .utilities-grid {
+    grid-template-columns: 1fr;
+  }
+}

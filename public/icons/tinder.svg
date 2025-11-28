@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="none" viewBox="0 0 48 48" id="tinder">
+  <rect width="48" height="48" fill="url(#paint0_radial)" rx="24"></rect>
+  <path fill="#fff" fill-rule="evenodd" d="M19.12 21.305C19.105 21.3103 19.0888 21.311 19.0734 21.3067C19.0581 21.3024 19.0444 21.2935 19.0344 21.2812C18.0877 20.0277 17.8499 17.8727 17.792 17.045C17.7801 16.8856 17.6009 16.796 17.4574 16.8761C14.5342 18.5181 11.8218 22.4023 11.8218 26.1525C11.8218 32.5951 16.2967 38 24 38C31.2173 38 36.1782 32.4294 36.1782 26.1532C36.1782 17.9409 30.3095 12.4845 25.0822 10.0179C25.0517 10.0035 25.0178 9.99763 24.9841 10.0009C24.9505 10.0041 24.9183 10.0163 24.8911 10.0363C24.8638 10.0562 24.8424 10.0832 24.8292 10.1143C24.8159 10.1454 24.8113 10.1795 24.8158 10.213C25.489 14.6387 24.559 19.4521 19.12 21.305Z" clip-rule="evenodd"></path>
+  <defs>
+    <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientTransform="translate(24 48)scale(51.2798)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF7854"></stop>
+      <stop offset="1" stop-color="#FD267D"></stop>
+    </radialGradient>
+  </defs>
+</svg>
