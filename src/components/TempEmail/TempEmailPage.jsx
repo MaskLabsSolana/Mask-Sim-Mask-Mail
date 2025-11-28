@@ -35,7 +35,7 @@ const TempEmailPage = () => {
     try {
       setLoadingGenerate(true);
       const res = await axios.post(
-        "https://shadow-bcakend-notluci.replit.app/api/create-email"
+        "https://masklabs.backend.app/api/create-email"
       );
       const { email, token: authToken } = res.data;
 
