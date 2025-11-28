@@ -14,7 +14,7 @@ const EmailDetailPage = () => {
       try {
         const token = localStorage.getItem("temp_token");
         const res = await fetch(
-          `https://shadow-bcakend-notluci.replit.app/api/message/${id}`,
+          `https://masklabs.backend.app/api/message/${id}`,
           {
             headers: { Authorization: `Bearer ${token}` },
           }
