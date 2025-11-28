@@ -100,7 +100,7 @@ const SelectedNumberBox = ({
     const interval = setInterval(async () => {
       try {
         const res = await fetch(
-          `https://shadow-bcakend-notluci.replit.app/api/smspva/otp/${orderId}`,
+          `https://masklabs.backend.app/api/otp/${orderId}`,
           { method: "GET", headers: { "Cache-Control": "no-cache" } }
         );
         const json = await res.json();
